@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Music (Optional, user initiates) -->
+    <!-- <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- UI Overlay -->
+        <div id="ui-layer">
+            <div id="score-board">
+                <span>❤️ Love Meter: </span>
+                <div class="progress-bar">
+                    <div id="love-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Warning Screen -->
+        <div id="mobile-screen" class="screen hidden">
+            <h1>laptop py dakho</h1>
+            <p>mri sust bndi</p>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active"> <img src="images/cat-heart.gif" alt="GIF Placeholder" class="gif-placeholder first">
+            <h1>Chalo ayo mara dil pakar k dakho...</h1>
+            <button id="start-btn" class="btn">Start to kro na pgl</button>
+        </div>
+
+        <!-- Proposal Modal (Hidden initially) -->
+        <div id="proposal-screen" class="screen hidden">
+            <div class="proposal-content"> <img src="images/rusure.gif" alt="GIF Placeholder" class="gif-placeholder second">
+                <p class="sub-text">Mara dil to apny pakar lia kia ab kuch pochu...</p>
+                <h1>Kia ap mry choty choty cute cute sy bacho ki maa bano gi?<br> r ha kia ap mri Valentine bano gi🫣</h1>
+               <div class="buttons">
+                    <button id="yes-btn" class="btn yes-btn">HAAA! 😗</button>
+                    <button id="no-btn" class="btn no-btn">NHI 🥺</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Are You Sure Screen 1 -->
+        <div id="are-you-sure-1" class="screen hidden">
+            <div class="proposal-content">
+                <img src="images\3shocked-1.gif" alt="GIF Placeholder" class="gif-placeholder">
+                <h1>kia mtlb ni chalo last chance dia phr soch lo?</h1>
+                <div class="buttons">
+                    <button id="yes-btn-1" class="btn yes-btn">Haaa bano gi! 🫣</button>
+                    <button id="no-btn-1" class="btn no-btn">Nhi sochna</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Are You Sure Screen 2 -->
+        <div id="are-you-sure-2" class="screen hidden">
+            <div class="proposal-content">
+                <img src="images\4.crying.gif" alt="GIF Placeholder" class="gif-placeholder">
+                <h1>ma khata hu soch lo</h1>
+
+                <div class="buttons">
+                    <button id="yes-btn-2" class="btn yes-btn">Yar ap to jan ho mri 🥺</button>
+                    <button id="no-btn-2" class="btn no-btn">Ni bano gi</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Are You Sure Screen 3 -->
+        <div id="are-you-sure-3" class="screen hidden">
+            <div class="proposal-content">
+                <img src="images\5.crying.gif" alt="GIF Placeholder" class="gif-placeholder">
+                <h1>ma phr bolta hu soch lo</h1>
+                <p class="sub-text">last chance...</p>
+                <div class="buttons">
+                    <button id="yes-btn-3" class="btn yes-btn">hehehe</button>
+                    <button id="no-btn-3" class="btn no-btn">bola ha na ni</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gun Screen -->
+        <div id="gun-screen" class="screen hidden">
+            <div class="proposal-content">
+                <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXJwbDd6NmxkZjdkNmFudHhjOXd0b2I0anplNDgxZHF3YWNlc3BwdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/y93x7gLXTO5dnSWCEI/giphy.gif" alt="GIF Placeholder" class="gif-placeholder">
+                <h1>🔫</h1>
+                <p class="sub-text">Ha bol rhi ho k ni...</p>
+                <div class="buttons">
+                    <button id="yes-btn-gun" class="btn yes-btn">Haaa!</button>
+                    <button id="no-btn-gun" class="btn no-btn">Nhi</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Celebration Overlay -->
+        <div id="celebration-screen" class="screen hidden">
+              <img src="images\idc.gif" alt="GIF Placeholder" class="gif-placeholder">
+              <h1>I love you januuuuuuuu!</h1>
+            <p>Ummmmmmmmmmmaaaaaaaaaahhhhhhhhhhhh</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
